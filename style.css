@@ -1,0 +1,10 @@
+body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #87CEEB; /* 天藍色背景 */
+}
+
+canvas {
+  display: block;
+}
